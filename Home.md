@@ -324,35 +324,34 @@ console.log(counter.getCount()); // Output: 1
 
 La clase es una plantilla que define la estructura y comportamiento de un objeto.<br>
 Para la declaración se debera iniciar con un modificador de acceso, seguido de la palabra reservada "menu" finalizando con un nombre para la clase. <br>
-	*Ejemplo:*<br>
-	```
-	Desayuno menu Ejemplo {
-	```
+*Ejemplo:*<br>
+```	Desayuno menu Ejemplo {
+```
 	*Descripción: se creo la clase publica(desayuno) con nombre "Ejemplo".*
 	
 ##Atributo
 
 Es una variable que forma parte de una clase u objeto y describe alguna característica o estado de dicho objeto.<br>
 Se debe de iniciar declarando el modificador de acceso, seguido del tipo de variable, por ultimo el nombre a declarar..<br>
-	*Ejemplo:*<br>
-	```
+*Ejemplo:*<br>
+```
 	Cena ravioli nombre;
 	Cena codito edad;
 
-	```
+```
 	*Descripción: se creo el atributo privado(cena) con tipo de dato char(ravioli) e int(codito) con nombres "nombre", "edad" respectivamente.*
 
 ##Constructor
 
 Es un método especial dentro de una clase que se utiliza para inicializar los atributos de un objeto cuando se crea una instancia de esa clase.<br>
 
-	*Ejemplo:*<br>
-	```
+*Ejemplo:*<br>
+```
 	Desayuno Ejemplo(ravioli nombre, codito edad){
 		preparar.nombre = nombre;
 		preparar.edad = edad;
 	}
-	```
+```
 	*Descripción: se creo el atributo privado(cena) con tipo de dato char(ravioli) e int(codito) con nombres "nombre", "edad" respectivamente.*
 
 ## Alcances de Variables
@@ -362,14 +361,14 @@ Un método es un bloque de código que realiza una tarea específica. <br>
 Puede aceptar cero o más parámetros como entrada y puede devolver un resultado.<br> 
 Los métodos son utilizados para organizar la lógica de un programa de manera modular, lo que facilita la reutilización y el mantenimiento del código.<br>
 
-	*Ejemplo:*<br>
-	```
+*Ejemplo:*<br>
+
+```
 	Desayuno espagueti Ejemplometodo(ravioli nombre, codito edad){
 	//INSTANCIA
 	Ejemploclase preparando ejemploclase1 = mezclando Ejemploclase(“Jose”, 29);
 	}
-	```
-
+```
 ## Impresión 
 Impresión de información a consola o a una ventana emergente.
 
