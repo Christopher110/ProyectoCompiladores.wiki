@@ -10,59 +10,6 @@ Sarten: Se utiliza para declarar variable con ámbito de bloque.
 Refil: Devuelve un valor de una función.
 ```
 
-# Modificadores de Acceso
-En JavaScript, no hay modificadores de acceso como en lenguajes orientados a objetos como Java o C#. Sin embargo, hay convenciones de nomenclatura y patrones que se utilizan para simular el comportamiento de acceso privado y público. Estas convenciones están relacionadas con el alcance de las variables y las funciones en JavaScript.
-
-## Public | Desayuno
-
-Las variables y funciones que se declaran fuera de una función son accesibles desde cualquier parte del código, lo que las hace públicas
-```
-Ingrediente(var) Desayuno = 10;
-
-Sarten(function) FuncionPublica() {
-  console.log("Esto es una funcion Publica");
-}
-```
-## Privado por convención| Almuerzo
- Las variables y funciones que comienzan con un guion bajo (_) se consideran convencionalmente como privadas, lo que significa que no deberían ser accedidas o modificadas desde fuera del objeto que las contiene. Sin embargo, esto no impide el acceso real, simplemente es una convención.
-
-```
-
-Ingrediente(var) _Almuerzo = 20;
-
-Sarten(function) _FuncionPrivada() {
-  console.log("This is a private function");
-}
-```
-
-## Clausuras (Closures)| Cena
-
-Puedes simular variables y funciones privadas utilizando clausuras. Al definir una función dentro de otra función, la función interna tiene acceso al alcance de la función externa, pero no se puede acceder a ella desde fuera. Por lo tanto, puedes utilizar este patrón para crear variables y funciones privadas. 
-
-```
-Sarten(function) Counter() {
-  Ingrediente(var) Cena = 0; // variable privada
-
-  refil(return) {
-    increment: Sarten() {
-      Cena++;
-    },
-    decrement: Sarten() {
-      Cena--;
-    },
-    getCount: Sarten() {
-      refil Cena;
-    }
-  };
-}
-
-Ingrediente counter = Counter();
-console.log(counter.getCount()); // Output: 0
-counter.increment();
-console.log(counter.getCount()); // Output: 1
-```
-
-
 ## Alcances de Variables
 
 ## Impresión 
@@ -102,47 +49,3 @@ const ingredientes = ["harina", "azúcar", "huevos", "leche"];
 
 // Enumeración de pasos de cocina
 const pasos = ["mezclar", "hornear", "decorar", "servir"];
-
-## Bloques de Código
-
-### Algoritmo de Papas Fritas para los Números de Fibonacci
-El algoritmo utiliza una técnica similar a la preparación de papas fritas en una sartén para calcular los números de Fibonacci. La sartén representa el ámbito de la función, donde se preparan y se cocinan las papas (los números de Fibonacci).
-```
-    {   
-    Sarten(es la variable function por ejemplo) PapasFritas(n){
-        papas a = 0;
-        sal b = 1;
-        aceite temp;
-        
-        (for)freir( papas i = 0; i < n; n++)
-            temp = a;
-            a = b;
-            b = temp + b;
-        } cocinar(funcion return) a;
-    }
-
-```
-### Algoritmo de Papas Fritas para los Números de Fibonacci con Una Clase
-
-
-```
-Cena(clase) PapasFritas(nombre de la clase) {
-IngredientesPapasFritas(n) {
-       	Papa a = 0;
-        	Sal b = 1;
-        	Aceite temp;
-
-Freir (for) (Papa i = 0; i < n; i++) {
-         		temp = a;
-            	a = b;
-           	 b = temp + b;
-      	}
-Cocinar a;
-}
-ServirPlato(n) {
-        Cocinar this.IngredientesPapasFritas(n);
-    }
-}
-porción(const) Plato = new PapasFritas();
-console.log(plato.ServirPlato(10));
-```
