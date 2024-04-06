@@ -206,7 +206,7 @@ Estos operadores se utilizan en expresiones lógicas y devuelven verdadero o fal
         print("Las condiciones no son verdaderas.")
     }
     ```
-    *Descripción: el operador `-` realizara la resta y la almanerará en "resultado".*
+    *Descripción: el operador `&` combinara las condiciones, devolverá "Verdadero" si todas las condiciones se cumplen, de lo contrario devuelve "Falso".*
 <br>
 
 2. Or ( | )<br>
@@ -218,7 +218,7 @@ Estos operadores se utilizan en expresiones lógicas y devuelven verdadero o fal
         print("Ninguna de las condiciones es verdadera.")
     }
     ```
-    *Descripción: el operador `*` realizara la multiplicación y la almanerará en "resultado".*
+    *Descripción: el operador `|` combinara las condiciones, devolverá "Verdadero" si almenos una de las condiciones se cumple, devuelve "Falso" cuando ninugna condición se cumple.*
 <br>
 
 
