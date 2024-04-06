@@ -3,18 +3,18 @@
 Conoceremos los tipos de datos que tenemos para nuestro lenguaje 
 
 1. Tipo String caracter para la creacion de cadenas <br>
-*Ejemplo*<br>
+ *Ejemplo*<br>
 
-![image](https://github.com/Christopher110/ProyectoCompiladores/assets/98490517/7d2f1a19-b440-4ddd-b9c7-7fd29953569d)
+ ![image](https://github.com/Christopher110/ProyectoCompiladores/assets/98490517/7d2f1a19-b440-4ddd-b9c7-7fd29953569d)
 
-*Descripcion: tipo de variable string.*
+ *Descripcion: tipo de variable string.*
 
 2. Tipo Int caracter para la numeros enteros <br>
-*Ejemplo*<br>
+ *Ejemplo*<br>
 
-![image](https://github.com/Christopher110/ProyectoCompiladores/assets/98490517/7591af3c-bdcd-484b-9698-aa3db43b6cda)
+ ![image](https://github.com/Christopher110/ProyectoCompiladores/assets/98490517/7591af3c-bdcd-484b-9698-aa3db43b6cda)
 
-*Descripcion: tipo de variable int.*
+ *Descripcion: tipo de variable int.*
 
 3. Tipo double caracter para la creacion de numeros con decimales <br>
 *Ejemplo*<br>
