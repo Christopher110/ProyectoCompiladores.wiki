@@ -1,9 +1,9 @@
 # CHEFBIMS.JC
 
-_**Chefbims.jc**_ es un lenguaje de programación único e innovador que fusiona el mundo culinario con el código informático. Está inspirado en los diversos aspectos de la cocina, desde ingredientes frescos hasta platillos, CHEFSBIMS.JC ofrece una experiencia de codificación deliciosa.
+_**CHEFBIMS.JC**_ es un lenguaje de programación único e innovador que fusiona el mundo culinario con el código informático. Está inspirado en los diversos aspectos de la cocina, desde ingredientes frescos hasta platillos, CHEFSBIMS.JC ofrece una experiencia de codificación deliciosa.
 Inspirado en todo lo relacionado con el mundo culinario, cada carácter tiene el nombre de una comida, acción en la cocina, ingredientes, platillos, etc.<br>
 
-Cada característica de CHEFSBIMS.JC está diseñada para reflejar el vocabulario y las prácticas culinarias. Desde la declaración de variables que toma prestados nombres de ingredientes hasta los tipos de datos que se basan en tipos de pastas, como codito o macarron, cada elemento del lenguaje te sumerge en un mundo gastronómico lleno de sabor y creatividad.
+Cada característica de _**CHEFBIMS.JC**_ está diseñada para reflejar el vocabulario y las prácticas culinarias. Desde la declaración de variables que toma prestados nombres de ingredientes hasta los tipos de datos que se basan en tipos de pastas, como codito o macarron, cada elemento del lenguaje te sumerge en un mundo gastronómico lleno de sabor y creatividad.
 
 Con CHEFSBIMS.JC, puedes "cocinar" tus algoritmos como si estuvieras preparando una receta culinaria. 
 
