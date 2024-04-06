@@ -10,13 +10,21 @@ Caracteres: =, <, +, -, *, /, %, !, &, |, (, ), :, [, ], {, }, “, ”, ;
 ```
 
 ## Declaración de Variables
- Conocidos como identificadores predefinidos<br>
+```
+Declaro variableNo1 :: spaghetti
+Declaro variableNo2 :: canasta de ingredientes[]
+Declaro variableNo3 :: recetario(pagina, receta)
+Declaro variableNo4 :: Listado<ingredientes>
+```
+
+## Palabras Clave
+Conocidos como identificadores predefinidos<br>
 ```
 Ingredientes: Se usa para declarar variables
 Sarten: Se utiliza para declarar variable con ámbito de bloque.
 Refil: Devuelve un valor de una función.
 ```
-## Palabras Clave
+
 
 ## Tipos de Datos
 
