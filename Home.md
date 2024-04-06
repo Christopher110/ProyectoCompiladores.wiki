@@ -3,10 +3,11 @@
 
 ## Alfabeto
 Su alfabeto se compone por:
-
->Letras: [a-zA-Z]
->Dígitos: [0-9]
->Caracteres: =, <, +, -, *, /, %, !, &, |, (, ), :, [, ], {, }, “, ”, ;
+```
+Letras: [a-zA-Z]
+Dígitos: [0-9]
+Caracteres: =, <, +, -, *, /, %, !, &, |, (, ), :, [, ], {, }, “, ”, ;
+```
 
 ## Declaración de Variables
  Conocidos como identificadores predefinidos<br>
@@ -225,39 +226,36 @@ Estos operadores se utilizan en expresiones lógicas y devuelven verdadero o fal
 
 ## Ciclos
 
->### Milanesa:
->*Ejemplo:*<br>
->```
->milanesa (x <= 5){
->   emplatar(x);
->   x++;
->} 
->```
->*Descripción: se utiliza para ejecutar un bloque de código repetidamente mientras se cumpla una condición específica. Básicamente, el bloque de código dentro de "Milanesa" se ejecutará una y otra vez mientras la condición sea verdadera.*
-><br>
+### Milanesa:
+*Ejemplo:*<br>
+```
+milanesa (x <= 5){
+   emplatar(x);
+   x++;
+} 
+```
+*Descripción: se utiliza para ejecutar un bloque de código repetidamente mientras se cumpla una condición específica. Básicamente, el bloque de código dentro de "Milanesa" se ejecutará una y otra vez mientras la condición sea verdadera.*
 <br>
 
->### Cocinar Milanesa:
->*Ejemplo:*<br>
->```
->cocinar{
->   emplatar(x);
->   x++;
->}milanesa(x<=5);
->```
->*Descripción: se utiliza para ejecutar un bloque de código al menos una vez antes de que se verifique la condición, independientemente si la condición es verdadera o falsa al principio.*
-><br>
+### Cocinar Milanesa:
+*Ejemplo:*<br>
+```
+cocinar{
+   emplatar(x);
+   x++;
+}milanesa(x<=5);
+```
+*Descripción: se utiliza para ejecutar un bloque de código al menos una vez antes de que se verifique la condición, independientemente si la condición es verdadera o falsa al principio.*
 <br>
 
->### Freir:
->*Ejemplo:*<br>
->```
->Freir(codito x = 1; x <= 5; x++){
->   emplatar(x);
->}
->```
->*Descripción: se utiliza para iterar sobre una secuencia de elementos, como una lista, una tupla, un rango de números u otro tipo de datos iterables. Ejecuta un bloque de código un número específico de veces o para procesar cada elemento de una colección de datos.*
-><br>
+### Freir:
+*Ejemplo:*<br>
+```
+Freir(codito x = 1; x <= 5; x++){
+   emplatar(x);
+}
+```
+*Descripción: se utiliza para iterar sobre una secuencia de elementos, como una lista, una tupla, un rango de números u otro tipo de datos iterables. Ejecuta un bloque de código un número específico de veces o para procesar cada elemento de una colección de datos.*
 <br>
 
 # Modificadores de Acceso
