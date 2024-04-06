@@ -6,6 +6,8 @@ milanesa (x <= 5){
    x++;
 } 
 ```
+![image](https://github.com/Christopher110/ProyectoCompiladores/assets/98490517/0f98d67a-f7c7-4808-9f59-7ad74ec2d8c3)
+
 *Descripción: se utiliza para ejecutar un bloque de código repetidamente mientras se cumpla una condición específica. Básicamente, el bloque de código dentro de "Milanesa" se ejecutará una y otra vez mientras la condición sea verdadera.*
 <br>
 
