@@ -241,8 +241,42 @@ Estos operadores se utilizan en expresiones lógicas y devuelven verdadero o fal
 ## Métodos, Parámetros
 
 ## Impresión 
+Impresión de información a consola o a una ventana emergente.
+
+// Para imprimir en consola
+function cocinar(mensaje) {
+console.log(mensaje);
+}
+
+// Para mostrar en una ventana emergente
+function servir(mensaje) {
+	alert(mensaje);
+}
+
+Impresión en consola
+function cocinar(plato) {
+    console.log("Preparando " + plato + "...");
+}
+// Uso:
+cocinar("lasaña");
+Ventana emergente:
+function servirPostre(postre) {
+    alert("¡Postre listo para servir: " + postre + "!");
+}
+
+//  Uso:
+servirPostre("tarta de manzana");
 
 ## Enumeraciones
+
+Utilizar términos relacionados con ingredientes, utensilios de cocina o etapas de preparación. Por ejemplo:
+
+ingredientes = [harina, azúcar, huevos, leche]
+// Enumeración de ingredientes
+const ingredientes = ["harina", "azúcar", "huevos", "leche"];
+
+// Enumeración de pasos de cocina
+const pasos = ["mezclar", "hornear", "decorar", "servir"];
 
 ## Bloques de Código
 
