@@ -202,6 +202,7 @@ Estos operadores se utilizan en expresiones lógicas y devuelven verdadero o fal
     }
     ```
     *Descripción: el operador `-` realizara la resta y la almanerará en "resultado".*
+<br>
 
 2. Or ( | )<br>
     *Ejemplo:*<br>
@@ -213,6 +214,7 @@ Estos operadores se utilizan en expresiones lógicas y devuelven verdadero o fal
     }
     ```
     *Descripción: el operador `*` realizara la multiplicación y la almanerará en "resultado".*
+<br>
 
 
 ## Sentencias de Control
