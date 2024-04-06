@@ -12,19 +12,25 @@ Caracteres: =, <, +, -, *, /, %, !, &, |, (, ), :, [, ], {, }, “, ”, ;
 ## Declaración de Variables
  Conocidos como identificadores predefinidos<br>
 ...
+
 Var
 Ingredientes 
 ...
+
 *Se usa para declarar variables*<br>
 ...
+
 Función 
 Sartén 
 ...
+
 *Se utiliza para declarar variable con ámbito de bloque.*<br>
 ...
+
 Return 
 Refil
 ...
+
 *Devuelve un valor de una función.*<br>
 
 ## Palabras Clave
