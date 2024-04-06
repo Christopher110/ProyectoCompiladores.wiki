@@ -80,6 +80,7 @@ Se utilizan para asignar un valor a una variable.<br>
     ```
     *Descripción: el valor actual de "resultado" se divide por 5 y luego se guarda ese nuevo valor en la variable "resultado".*
 <br>
+
 ### Aritméticos
 Son herramientas fundamentales para realizar operaciones matemáticas.<br>
 <br>
