@@ -27,8 +27,8 @@ Se utilizan para asignar un valor a una variable.<br>
 
 | Operación                 | Ejemplo          | Descripción                                                                                          |
 |---------------------------|------------------|------------------------------------------------------------------------------------------------------|
-| Asignación valor de variable (=) | resultado = 5  | A "resultado" se le asignará el valor `5`.                                                           |
-| Menor Igual que (<=)      | resultado <= 5 | Comprobará si el valor almacenado en "resultado" es menor o igual a `5`.                               |
+| Asignación valor de variable (=) | resultado=5  | A "resultado" se le asignará el valor `5`.                                                           |
+| Menor Igual que (<=)      | resultado<=5 | Comprobará si el valor almacenado en "resultado" es menor o igual a `5`.                               |
 | Mayor Igual que (>=)      | resultado >= 5 | Comprobará si el valor almacenado en "resultado" es mayor o igual a `5`.                               |
 | Asignación de Suma (+=)   | resultado += 5 | El valor actual de "resultado" se incrementa en 5 y luego se guarda ese nuevo valor en la variable "resultado". |
 | Asignación de Resta (-=)  | resultado -= 5 | El valor actual de "resultado" se disminuye en 5 y luego se guarda ese nuevo valor en la variable "resultado". |
