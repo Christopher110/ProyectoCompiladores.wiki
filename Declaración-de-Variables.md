@@ -11,7 +11,4 @@ La estructura que se debe seguir es la siguiente:
 
 ## Algunos ejemplos para la declaración de variables son
 
-- `Declaro test1 :: spaghetti`
-- `Declaro test2 :: canastaDeIngredientes[]`
-- `Declaro test3 :: recetario(pagina,receta)`
-- `Declaro test4 :: Listado<ingredientes>`
+![image](https://github.com/Christopher110/ProyectoCompiladores/assets/98490517/ca74899f-ef99-44b9-bac2-53915f7cc38a)
