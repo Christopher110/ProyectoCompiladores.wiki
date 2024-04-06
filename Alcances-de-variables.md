@@ -1,4 +1,3 @@
-## Alcances de variables 
 
 ### Alcance local
 
