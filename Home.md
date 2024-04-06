@@ -146,7 +146,7 @@ Los operadores de igualdad comparan dos valores y determinan si son iguales o di
 <br>
 
 1. Igualdad (==)<br>
-    Ejemplo:<br>
+    *Ejemplo:*<br>
     ```
     resultado == 5
     ```
@@ -154,7 +154,7 @@ Los operadores de igualdad comparan dos valores y determinan si son iguales o di
 <br>
 
 2. Desigualdad (!=)<br>
-    Ejemplo:<br>
+    *Ejemplo:*<br>
     ```
     resultado != 5
     ```
@@ -162,7 +162,7 @@ Los operadores de igualdad comparan dos valores y determinan si son iguales o di
 <br>
 
 3. Menor que (<)<br>
-    Ejemplo:<br>
+    *Ejemplo:*<br>
     ```
     resultado < 5
     ```
@@ -170,7 +170,7 @@ Los operadores de igualdad comparan dos valores y determinan si son iguales o di
 <br>
 
 4. Mayor que (>)<br>
-    Ejemplo:<br>
+    *Ejemplo:*<br>
     ```
     resultado > 5
     ```
@@ -178,7 +178,7 @@ Los operadores de igualdad comparan dos valores y determinan si son iguales o di
 <br>
 
 5. Menor o Igual que (<=)<br>
-    Ejemplo:<br>
+    *Ejemplo:*<br>
     ```
     resultado <= 5
     ```
@@ -186,7 +186,7 @@ Los operadores de igualdad comparan dos valores y determinan si son iguales o di
 <br>
 
 6. Mayor o Igual que (>=)<br>
-    Ejemplo:<br>
+    *Ejemplo:*<br>
     ```
     resultado >= 5
     ```
@@ -198,7 +198,7 @@ Estos operadores se utilizan en expresiones lógicas y devuelven verdadero o fal
 <br>
 
 1. And (&)<br>
-    Ejemplo:<br>
+    *Ejemplo:*<br>
     ```
     sichef (x = 6 & x = 8){
         print("Las condiciones son verdaderas.")
