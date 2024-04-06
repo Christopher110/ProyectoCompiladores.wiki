@@ -37,5 +37,5 @@ ServirPlato(n) {
     }
 }
 porción(const) Plato = new PapasFritas();
-console.log(plato.ServirPlato(10));
+emplatar(plato.ServirPlato(10));
 ```
