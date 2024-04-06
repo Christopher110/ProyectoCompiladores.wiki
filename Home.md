@@ -31,8 +31,6 @@ Se utilizan para asignar un valor a una variable.<br>
     resultado = 5
     ```
 
-![resultado = 5](https://drive.google.com/file/d/1UWnLSfCJVfWOOH-YoT1TruhBGpNQuomm/view?usp=drive_link)
-
 
     *Descripción: a resultado se le asignara el valor `5`.*
 <br>
