@@ -9,14 +9,3 @@ Cada característica de CHEFSBIMS.JC está diseñada para reflejar el vocabulari
 Con CHEFSBIMS.JC, puedes "cocinar" tus algoritmos como si estuvieras preparando una receta culinaria. 
 
 Ya sea que estés mezclando ingredientes en una sentencia, cocinando un bucle para recorrer una lista de datos o sazonando tu código con operadores lógicos, CHEFSBIMS.JC te invita a explorar el arte de la programación de una manera completamente nueva y deliciosa.
-
-
-
-
-## Palabras Clave
-Conocidos como identificadores predefinidos<br>
-```
-Ingredientes: Se usa para declarar variables
-Sarten: Se utiliza para declarar variable con ámbito de bloque.
-Refil: Devuelve un valor de una función.
-```
