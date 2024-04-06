@@ -1,4 +1,3 @@
-
 ## Métodos, Parámetros
 Un método es un bloque de código que realiza una tarea específica. <br>
 Puede aceptar cero o más parámetros como entrada y puede devolver un resultado.<br> 
@@ -6,9 +5,4 @@ Los métodos son utilizados para organizar la lógica de un programa de manera m
 
 *Ejemplo:*<br>
 
-```
-	Desayuno espagueti Ejemplometodo(ravioli nombre, codito edad){
-	//INSTANCIA
-	Ejemploclase preparando ejemploclase1 = mezclando Ejemploclase(“Jose”, 29);
-	}
-```
+![image](https://github.com/Christopher110/ProyectoCompiladores/assets/98490517/a2898c11-9a6c-49b9-ace8-a0d24addd917)
