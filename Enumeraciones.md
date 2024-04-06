@@ -3,9 +3,7 @@
 ```
 ingredientes = [harina, azúcar, huevos, leche]
 
-
 ```
-
 // Enumeración de ingredientes
 const ingredientes = ["harina", "azúcar", "huevos", "leche"];
 
