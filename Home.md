@@ -202,9 +202,9 @@ Estos operadores se utilizan en expresiones lógicas y devuelven verdadero o fal
 1. And (&)<br>
     Ejemplo:<br>
     ```
-    if (x = 6 & x = 8){
+    sichef (x = 6 & x = 8){
         print("Las condiciones son verdaderas.")
-    }else{
+    }enfriar{
         print("Las condiciones no son verdaderas.")
     }
     ```
@@ -214,9 +214,9 @@ Estos operadores se utilizan en expresiones lógicas y devuelven verdadero o fal
 2. Or ( | )<br>
     *Ejemplo:*<br>
     ```
-    if (x = 6 | x = 8){
+    sichef (x = 6 | x = 8){
         print("Al menos una de las condiciones es verdadera.")
-    }else{
+    }enfriar{
         print("Ninguna de las condiciones es verdadera.")
     }
     ```
