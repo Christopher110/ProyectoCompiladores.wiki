@@ -25,63 +25,16 @@ Refil: Devuelve un valor de una función.
 ### Asignación
 Se utilizan para asignar un valor a una variable.<br>
 
-1. Asignación valor de variable (=)<br>
-    *Ejemplo:*<br>
-    ```
-    resultado = 5
-    ```
+| Operación                 | Ejemplo          | Descripción                                                                                          |
+|---------------------------|------------------|------------------------------------------------------------------------------------------------------|
+| Asignación valor de variable (=) | `resultado = 5`  | A "resultado" se le asignará el valor `5`.                                                           |
+| Menor Igual que (<=)      | `resultado <= 5` | Comprobará si el valor almacenado en "resultado" es menor o igual a `5`.                               |
+| Mayor Igual que (>=)      | `resultado >= 5` | Comprobará si el valor almacenado en "resultado" es mayor o igual a `5`.                               |
+| Asignación de Suma (+=)   | `resultado += 5` | El valor actual de "resultado" se incrementa en 5 y luego se guarda ese nuevo valor en la variable "resultado". |
+| Asignación de Resta (-=)  | `resultado -= 5` | El valor actual de "resultado" se disminuye en 5 y luego se guarda ese nuevo valor en la variable "resultado". |
+| Asignación de Multiplicación (*=) | `resultado *= 5` | El valor actual de "resultado" se multiplica por `5` y luego se guarda ese nuevo valor en la variable "resultado". |
+| Asignación de División (/=) | `resultado /= 5` | El valor actual de "resultado" se divide por 5 y luego se guarda ese nuevo valor en la variable "resultado".   |
 
-
-    *Descripción: a resultado se le asignara el valor `5`.*
-<br>
-
-2. Menor Igual que (<=)<br>
-    *Ejemplo:*<br>
-    ```
-    resultado <= 5
-    ```
-    *Descripción: comprobará si el valor almacenado en "resultado" es menor o igual a `5`.*
-<br>
-
-3. Mayor Igual que (>=)<br>
-    *Ejemplo:*<br>
-    ```
-    resultado >= 5
-    ```
-    *Descripción: comprobará si el valor almacenado en "resultado" es mayor o igual a `5`.*
-<br>
-
-4. Asignación de Suma (+=)<br>
-    *Ejemplo:*<br>
-    ```
-    resultado += 5
-    ```
-    *Descripción: el valor actual de "resultado" se incrementa en 5 y luego se guarda ese nuevo valor en la variable "resultado"*
-<br>
-
-5. Asignación de Resta (-=)<br>
-    *Ejemplo:*<br>
-    ```
-    resultado -= 5
-    ```
-    *Descripción: el valor actual de "resultado" se disminuye en 5 y luego se guarda ese nuevo valor en la variable "resultado".*
-<br>
-
-6. Asignación de Multiplicación (*=)<br>
-    *Ejemplo:*<br>
-    ```
-    resultado *= 5
-    ```
-    *Descripción: el valor actual de "resultado" se multiplica por `5` y luego se guarda ese nuevo valor en la variable "resultado".*
-<br>
-
-7. Asignación de Division (/=)<br>
-    *Ejemplo:*<br>
-    ```
-    resultado /= 5
-    ```
-    *Descripción: el valor actual de "resultado" se divide por 5 y luego se guarda ese nuevo valor en la variable "resultado".*
-<br>
 
 ### Aritméticos
 Son herramientas fundamentales para realizar operaciones matemáticas.<br>
