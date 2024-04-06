@@ -86,6 +86,7 @@ Son herramientas fundamentales para realizar operaciones matemáticas.<br>
     resultado = 5 + 5
     ```
     *Descripción: el operador `+` realizara la suma y la almanerará en "resultado".*
+<br>
 
 2. Resta (-)<br>
     *Ejemplo:*<br>
@@ -93,6 +94,7 @@ Son herramientas fundamentales para realizar operaciones matemáticas.<br>
     resultado = 5 - 5
     ```
     *Descripción: el operador `-` realizara la resta y la almanerará en "resultado".*
+<br>
 
 3. Multiplicación (*)<br>
     *Ejemplo:*<br>
@@ -100,6 +102,7 @@ Son herramientas fundamentales para realizar operaciones matemáticas.<br>
     resultado = 5 * 5
     ```
     *Descripción: el operador `*` realizara la multiplicación y la almanerará en "resultado".*
+<br>
 
 4. División(/)<br>
     *Ejemplo:*<br>
@@ -107,6 +110,7 @@ Son herramientas fundamentales para realizar operaciones matemáticas.<br>
     resultado = 10 / 2
     ```
     *Descripción: el operador `/` realizara la división y la almanerará en "resultado".*
+<br>
 
 5. Residuo (%)<br>
     *Ejemplo:*<br>
@@ -114,6 +118,7 @@ Son herramientas fundamentales para realizar operaciones matemáticas.<br>
     resultado < 5
     ```
     *Descripción: se evaluará que "resultado" sea menor a 5.*
+<br>
 
 6. Incremento (++)<br>
     *Ejemplo:*<br>
@@ -121,6 +126,7 @@ Son herramientas fundamentales para realizar operaciones matemáticas.<br>
     resultado++
     ```
     *Descripción: "resultado" se incrementa en uno.*
+<br>
 
 7. Decremento (--)<br>
     *Ejemplo:*<br>
@@ -129,12 +135,10 @@ Son herramientas fundamentales para realizar operaciones matemáticas.<br>
     ```
     *Descripción: "resultado" se disminuye en uno.**
 <br>
-<br>
 
 ### Igualdad y Relacionales 
 Los operadores de igualdad comparan dos valores y determinan si son iguales o diferentes entre sí. <br> Los operadores relacionales son fundamentales para la toma de decisiones basada en condiciones.<br>
 <br>
-
 
 1. Igualdad (==)<br>
     Ejemplo:<br>
@@ -142,6 +146,7 @@ Los operadores de igualdad comparan dos valores y determinan si son iguales o di
     resultado == 5
     ```
     *Descripción: el valor actual de "resultado" será igual a 5.*
+<br>
 
 2. Desigualdad (!=)<br>
     Ejemplo:<br>
@@ -149,6 +154,7 @@ Los operadores de igualdad comparan dos valores y determinan si son iguales o di
     resultado != 5
     ```
     *Descripción: se evaluará que "resultado" sea diferente a 5.*
+<br>
 
 3. Menor que (<)<br>
     Ejemplo:<br>
@@ -156,6 +162,7 @@ Los operadores de igualdad comparan dos valores y determinan si son iguales o di
     resultado < 5
     ```
     *Descripción: se evaluará que "resultado" sea menor a 5.*
+<br>
 
 4. Mayor que (>)<br>
     Ejemplo:<br>
@@ -163,6 +170,7 @@ Los operadores de igualdad comparan dos valores y determinan si son iguales o di
     resultado > 5
     ```
     *Descripción: se evaluará que "resultado" sea mayor a 5.*
+<br>
 
 5. Menor o Igual que (<=)<br>
     Ejemplo:<br>
@@ -170,6 +178,7 @@ Los operadores de igualdad comparan dos valores y determinan si son iguales o di
     resultado <= 5
     ```
     *Descripción: el valor actual de "resultado" se comparara si es menor o igual a 5.*
+<br>
 
 6. Mayor o Igual que (>=)<br>
     Ejemplo:<br>
@@ -177,7 +186,6 @@ Los operadores de igualdad comparan dos valores y determinan si son iguales o di
     resultado >= 5
     ```
     *Descripción: se comparara el valor actual de "resultado" si es mayor o igual a 5.*
-<br>
 <br>
 
 ### Relacionales (AND, OR)
