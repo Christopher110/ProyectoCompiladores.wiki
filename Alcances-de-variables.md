@@ -9,6 +9,7 @@ Si la variable es local eso nos dice que esta dentro de un bloque de codigo y po
 ## Alcance Global 
 
 Si la variable es global eso nos dice que esta fuera de un bloque de codigo como podemos ver a continuacion: 
+
 *Ejemplo:*
 
 ![image](https://github.com/Christopher110/ProyectoCompiladores/assets/98490517/4fc89eb8-37bf-4edf-adee-b840e0ab6618)
