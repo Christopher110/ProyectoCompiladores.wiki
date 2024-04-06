@@ -267,7 +267,7 @@ En JavaScript, no hay modificadores de acceso como en lenguajes orientados a obj
 ## Public | Desayuno
 
 Las variables y funciones que se declaran fuera de una función son accesibles desde cualquier parte del código, lo que las hace públicas
-```javascript 
+```
 Ingrediente(var) Desayuno = 10;
 
 Sarten(function) FuncionPublica() {
@@ -277,7 +277,7 @@ Sarten(function) FuncionPublica() {
 ## Privado por convención| Almuerzo
  Las variables y funciones que comienzan con un guion bajo (_) se consideran convencionalmente como privadas, lo que significa que no deberían ser accedidas o modificadas desde fuera del objeto que las contiene. Sin embargo, esto no impide el acceso real, simplemente es una convención.
 
-```javascript
+```
 
 Ingrediente(var) _Almuerzo = 20;
 
@@ -290,7 +290,7 @@ Sarten(function) _FuncionPrivada() {
 
 Puedes simular variables y funciones privadas utilizando clausuras. Al definir una función dentro de otra función, la función interna tiene acceso al alcance de la función externa, pero no se puede acceder a ella desde fuera. Por lo tanto, puedes utilizar este patrón para crear variables y funciones privadas. 
 
-```javascript
+```
 Sarten(function) Counter() {
   Ingrediente(var) Cena = 0; // variable privada
 
@@ -379,7 +379,7 @@ El algoritmo utiliza una técnica similar a la preparación de papas fritas en u
 ### Algoritmo de Papas Fritas para los Números de Fibonacci con Una Clase
 
 
-```javascript
+```
 Cena(clase) PapasFritas(nombre de la clase) {
 IngredientesPapasFritas(n) {
        	Papa a = 0;
