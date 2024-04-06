@@ -1,41 +1,10 @@
-### Algoritmo de Papas Fritas para los Números de Fibonacci
+## Algoritmo de Papas Fritas para los Números de Fibonacci
 
 El algoritmo utiliza una técnica similar a la preparación de papas fritas en una sartén para calcular los números de Fibonacci. La sartén representa el ámbito de la función, donde se preparan y se cocinan las papas (los números de Fibonacci).
-```
-{
-   Sarten(es la variable function por ejemplo) PapasFritas(n){
-        papas a = 0;
-        sal b = 1;
-        aceite temp;
-        
-        (for)freir( papas i = 0; i < n; n++)
-            temp = a;
-            a = b;
-            b = temp + b;
-        } cocinar(funcion return) a;
-}
-````
-### Algoritmo de Papas Fritas para los Números de Fibonacci con Una Clase
+
+![image](https://github.com/Christopher110/ProyectoCompiladores/assets/98490517/af225a97-3701-4d58-b259-2929b5ec84cb)
 
 
-```
-Cena(clase) PapasFritas(nombre de la clase) {
-IngredientesPapasFritas(n) {
-       	Papa a = 0;
-        	Sal b = 1;
-        	Aceite temp;
+## Algoritmo de Papas Fritas para los Números de Fibonacci con Una Clase
 
-Freir (for) (Papa i = 0; i < n; i++) {
-         		temp = a;
-            	a = b;
-           	 b = temp + b;
-      	}
-Cocinar a;
-}
-ServirPlato(n) {
-        Cocinar this.IngredientesPapasFritas(n);
-    }
-}
-porción(const) Plato = new PapasFritas();
-emplatar(plato.ServirPlato(10));
-```
+![image](https://github.com/Christopher110/ProyectoCompiladores/assets/98490517/0a2cd85a-8043-4df5-bd1e-893a2be14409)
