@@ -11,14 +11,14 @@ Caracteres: =, <, +, -, *, /, %, !, &, |, (, ), :, [, ], {, }, “, ”, ;
 
 ## Declaración de Variables
  Conocidos como identificadores predefinidos<br>
-
+```
 Ingredientes 
 *Se usa para declarar variables*<br>
 Sarten 
 *Se utiliza para declarar variable con ámbito de bloque.*<br>
 Refil
 *Devuelve un valor de una función.*<br>
-
+```
 ## Palabras Clave
 
 ## Tipos de Datos
