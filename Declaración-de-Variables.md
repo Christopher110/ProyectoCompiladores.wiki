@@ -3,7 +3,7 @@ En esta sección se encontrara la forma correcta para la **Declaración de las v
 # Estructura de declaración de variables
 
 La estructura que se debe seguir es la siguiente:
-|       |Nombre de la variable || Tipo de dato para la variable|
+|       |Nombre de la variable | Operador de asignación de tipo de dato | Tipo de dato para la variable|
 |-------|----------------------|-|-----------------------------|
 |Declaro|variableDePrueba1     |::|spaghetti|
 
