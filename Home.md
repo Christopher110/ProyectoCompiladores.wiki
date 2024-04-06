@@ -1,13 +1,6 @@
 # CHEFBIMS.JC
 **Chefbims.jc** es un lenguaje de programación inspirado en todo lo relacionado con el mundo culinario, cada carácter tiene el nombre de una comida, acción en la cocina, ingredientes, platillos, etc.<br>
 
-## Declaración de Variables
-```
-Declaro variableNo1 :: spaghetti
-Declaro variableNo2 :: canasta de ingredientes[]
-Declaro variableNo3 :: recetario(pagina, receta)
-Declaro variableNo4 :: Listado<ingredientes>
-```
 
 ## Palabras Clave
 Conocidos como identificadores predefinidos<br>
@@ -16,15 +9,6 @@ Ingredientes: Se usa para declarar variables
 Sarten: Se utiliza para declarar variable con ámbito de bloque.
 Refil: Devuelve un valor de una función.
 ```
-
-
-## Tipos de Datos
-
-
-
-## Sentencias de Control
-
-
 
 # Modificadores de Acceso
 En JavaScript, no hay modificadores de acceso como en lenguajes orientados a objetos como Java o C#. Sin embargo, hay convenciones de nomenclatura y patrones que se utilizan para simular el comportamiento de acceso privado y público. Estas convenciones están relacionadas con el alcance de las variables y las funciones en JavaScript.
@@ -211,6 +195,3 @@ ServirPlato(n) {
 porción(const) Plato = new PapasFritas();
 console.log(plato.ServirPlato(10));
 ```
-
-
-
