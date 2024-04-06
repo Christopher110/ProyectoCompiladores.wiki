@@ -1,4 +1,4 @@
-Impresión de información a consola o a una ventana emergente.
+## Impresión de información a consola o a una ventana emergente.
 
 // Para imprimir en consola
 function cocinar(mensaje) {
@@ -10,7 +10,7 @@ function servir(mensaje) {
 	alert(mensaje);
 }
 
-Impresión en consola
+## Impresión en consola
 function cocinar(plato) {
     console.log("Preparando " + plato + "...");
 }
