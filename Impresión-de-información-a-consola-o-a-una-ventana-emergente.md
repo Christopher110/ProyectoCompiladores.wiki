@@ -14,6 +14,8 @@ function servir(mensaje) {
 function cocinar(plato) {
     console.log("Preparando " + plato + "...");
 }
+
+
 // Uso:
 cocinar("lasaña");
 Ventana emergente:
