@@ -6,7 +6,7 @@ Para la declaración se debera iniciar con un modificador de acceso, seguido de 
 ```	
 Desayuno menu Ejemplo {
 ```
-Descripción: se creo la clase publica(desayuno) con nombre "Ejemplo".
+*Descripción: se creo la clase publica(desayuno) con nombre "Ejemplo".*
 	
 ## Atributo
 
@@ -18,7 +18,7 @@ Se debe de iniciar declarando el modificador de acceso, seguido del tipo de vari
 	Cena codito edad;
 
 ```
-Descripción: se creo el atributo privado(cena) con tipo de dato char(ravioli) e int(codito) con nombres "nombre", "edad" respectivamente.
+*Descripción: se creo el atributo privado(cena) con tipo de dato char(ravioli) e int(codito) con nombres "nombre", "edad" respectivamente.*
 
 ## Constructor
 
@@ -31,4 +31,4 @@ Es un método especial dentro de una clase que se utiliza para inicializar los a
 		preparar.edad = edad;
 	}
 ```
-Descripción: se creo el atributo privado(cena) con tipo de dato char(ravioli) e int(codito) con nombres "nombre", "edad" respectivamente.
+*Descripción: se creo el atributo privado(cena) con tipo de dato char(ravioli) e int(codito) con nombres "nombre", "edad" respectivamente.*
