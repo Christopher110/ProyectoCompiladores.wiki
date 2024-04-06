@@ -18,7 +18,7 @@ El algoritmo utiliza una técnica similar a la preparación de papas fritas en u
 ### Algoritmo de Papas Fritas para los Números de Fibonacci con Una Clase
 
 
-```javascript
+```
 Cena(clase) PapasFritas(nombre de la clase) {
 IngredientesPapasFritas(n) {
        	Papa a = 0;
