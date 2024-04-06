@@ -25,7 +25,7 @@ Caracteres: =, <, +, -, *, /, %, !, &, |, (, ), :, [, ], {, }, “, ”, ;
 
 ## Clases,
 
-## Alcanses de Variables
+## Alcances de Variables
 
 ## Métodos, Parámetros
 
