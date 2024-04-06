@@ -245,9 +245,12 @@ Estos operadores se utilizan en expresiones lógicas y devuelven verdadero o fal
 
 El algoritmo utiliza una técnica similar a la preparación de papas fritas en una sartén para calcular los números de Fibonacci. La sartén representa el ámbito de la función, donde se preparan y se cocinan las papas (los números de Fibonacci).
 
-```javascript
+### Algoritmo de Papas Fritas para los Números de Fibonacci
+
+El algoritmo utiliza una técnica similar a la preparación de papas fritas en una sartén para calcular los números de Fibonacci. La sartén representa el ámbito de la función, donde se preparan y se cocinan las papas (los números de Fibonacci).
+
 {   
-    Sarten(es la variable function por ejemplo) PapasFritas(n){
+    <span style="color:red">Sarten</span>(es la variable function por ejemplo) PapasFritas(n){
         papas a = 0;
         sal b = 1;
         aceite temp;
@@ -259,7 +262,6 @@ El algoritmo utiliza una técnica similar a la preparación de papas fritas en u
         } cocinar(funcion return) a;
     }
 }
-```
 ### Algoritmo de Papas Fritas para los Números de Fibonacci con Una Clase
 
 
