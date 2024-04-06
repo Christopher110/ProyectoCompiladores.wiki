@@ -1,4 +1,3 @@
-# Modificadores de Acceso
 En JavaScript, no hay modificadores de acceso como en lenguajes orientados a objetos como Java o C#. Sin embargo, hay convenciones de nomenclatura y patrones que se utilizan para simular el comportamiento de acceso privado y público. Estas convenciones están relacionadas con el alcance de las variables y las funciones en JavaScript.
 
 ## Public | Desayuno
