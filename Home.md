@@ -17,11 +17,8 @@ Caracteres: =, <, +, -, *, /, %, !, &, |, (, ), :, [, ], {, }, “, ”, ;
 
 ## Operadores
 
-## OPERADORES
-
 ### Asignación
 Se utilizan para asignar un valor a una variable.<br>
-<br>
 
 1. Asignación valor de variable (=)<br>
     *Ejemplo:*<br>
@@ -77,7 +74,6 @@ Se utilizan para asignar un valor a una variable.<br>
     resultado /= 5
     ```
     *Descripción: el valor actual de "resultado" se divide por 5 y luego se guarda ese nuevo valor en la variable "resultado".*
-<br>
 <br>
 
 ### Aritméticos
